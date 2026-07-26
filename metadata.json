@@ -1,0 +1,6 @@
+{
+  "name": "RailGuard AI",
+  "description": "Intelligent Railway Security and Incident Detection Platform powered by Google AI and Computer Vision",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
